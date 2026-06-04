@@ -1,0 +1,11 @@
+/* App.css is mostly reset as index.css has global styles */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  padding-top: 80px; /* Space for fixed navbar */
+}

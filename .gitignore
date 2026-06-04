@@ -1,0 +1,9 @@
+﻿@"
+/*
+!/ecommerce-backend/
+!/ecommerce-frontend/
+!/README.md
+!/.gitignore
+ecommerce-backend/node_modules/
+ecommerce-frontend/node_modules/
+"@
